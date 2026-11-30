@@ -16,3 +16,6 @@ def matrix_multiply(left, right):
     a=np.array(left)
     b=np.array(right)
     return (a@b).tolist()
+def transpose_matrix(matrix):
+    a=np.array(matrix)
+    return a.T.tolist()
