@@ -12,4 +12,7 @@ def matrix_vector_product(matrix, vector):
     a=np.array(matrix)
     b=np.array(vector)
     return (a@b).tolist()
-    
+def matrix_multiply(left, right):
+    a=np.array(left)
+    b=np.array(right)
+    return (a@b).tolist()
