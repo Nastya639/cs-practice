@@ -22,11 +22,11 @@ def transpose_matrix(matrix):
 def solve_system(matrix, vector):
     a=np.array(matrix)
     b=np.array(vector)
-    return np.linalg.solve(a,b).tolist()
+    return np.linalg.solve(a,b).round(6).tolist()
 def tensor_channel_mean(tensor):
     a=np.array(tensor)
     return a.mean(axis=-1).tolist()
 def point_distance(first, second):
     a=np.array(first)
     b=np.array(second)
-    return float(np.linalg.norm(a-b))
+    return round(float(np.linalg.norm(a-b)),6)
