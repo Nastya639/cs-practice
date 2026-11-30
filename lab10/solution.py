@@ -8,4 +8,8 @@ def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, va
     a=np.array(matrix).copy()
     a[row_start:row_stop, column_start:column_stop] = value
     return a.tolist()
+def matrix_vector_product(matrix, vector):
+    a=np.array(matrix)
+    b=np.array(vector)
+    return (a@b).tolist()
     
