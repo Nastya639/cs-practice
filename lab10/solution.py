@@ -23,3 +23,6 @@ def solve_system(matrix, vector):
     a=np.array(matrix)
     b=np.array(vector)
     return np.linalg.solve(a,b).tolist()
+def tensor_channel_mean(tensor):
+    a=np.array(tensor)
+    return a.mean(axis=-1).tolist()
