@@ -19,3 +19,7 @@ def matrix_multiply(left, right):
 def transpose_matrix(matrix):
     a=np.array(matrix)
     return a.T.tolist()
+def solve_system(matrix, vector):
+    a=np.array(matrix)
+    b=np.array(vector)
+    return np.linalg.solve(a,b).tolist()
