@@ -26,3 +26,7 @@ def solve_system(matrix, vector):
 def tensor_channel_mean(tensor):
     a=np.array(tensor)
     return a.mean(axis=-1).tolist()
+def point_distance(first, second):
+    a=np.array(first)
+    b=np.array(second)
+    return float(np.linalg.norm(a-b))
