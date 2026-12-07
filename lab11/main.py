@@ -62,3 +62,24 @@ ax.set_ylabel("Баллы")
 
 plt.savefig(charts / "04_study_score.png", dpi=150, bbox_inches="tight")
 plt.close(fig)
+
+##5
+fig, axes = plt.subplots(1, 2, figsize=(12, 4))
+
+axes[0].plot(days, visitors, marker="o", linewidth=2, color="steelblue")
+axes[0].set_title("Посещения библиотеки за неделю")
+axes[0].set_xlabel("День недели")
+axes[0].set_ylabel("Посетители, чел.")
+axes[0].grid(True, linestyle="--", alpha=0.7)
+
+bars = axes[1].bar(courses, students, color="cornflowerblue", width=0.6)
+axes[1].bar_label(bars, padding=3)
+axes[1].set_title("Запись на факультативы")
+axes[1].set_xlabel("Факультатив")
+axes[1].set_ylabel("Студенты, чел.")
+axes[1].set_ylim(0, 40)
+
+fig.suptitle("Данные студенческого кампуса")
+
+plt.savefig(charts / "05_two_panels.png", dpi=150, bbox_inches="tight")
+plt.close(fig)
